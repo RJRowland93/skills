@@ -1,0 +1,25 @@
+{
+  "name": "skills",
+  "version": "0.1.0",
+  "description": "Randal's engineering standards and the Claude Code skills that enforce them.",
+  "author": {
+    "name": "Randal"
+  },
+  "repository": "https://github.com/RJRowland93/skills",
+  "license": "MIT",
+  "keywords": [
+    "engineering",
+    "skills",
+    "adr",
+    "data-modeling",
+    "tdd"
+  ],
+  "skills": [
+    "./skills/engineering/adr",
+    "./skills/engineering/characterize",
+    "./skills/engineering/data-model-review",
+    "./skills/engineering/separate-concerns",
+    "./skills/engineering/shift-left",
+    "./skills/engineering/vertical-slice"
+  ]
+}
